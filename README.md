@@ -1,0 +1,1 @@
+# gc_lower_third_automatico-obs
